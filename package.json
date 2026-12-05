@@ -1,0 +1,34 @@
+{
+  "name": "whatsapp-ai-attendant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Intelligent WhatsApp assistant with automated scheduling and attendant panel",
+  "author": "Tales Augusto",
+  "scripts": {
+    "dev": "next dev -p 43500",
+    "build": "next build",
+    "start": "next start -p 43500",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "date-fns": "^4.4.0",
+    "lucide-react": "^1.87.0",
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.0",
+    "puppeteer": "^26.0.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}
