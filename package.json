@@ -8,7 +8,10 @@
     "dev": "next dev -p 43500",
     "build": "next build",
     "start": "next start -p 43500",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "vitest run",
+    "test:related": "vitest related --run",
+    "prepare": "husky"
   },
   "dependencies": {
     "better-sqlite3": "^13.2.0",
@@ -27,8 +30,17 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.6.3",
     "puppeteer": "^26.0.0",
     "tailwindcss": "4.3.3",
-    "typescript": "^5"
+    "typescript": "^5",
+    "vitest": "^1.6.1"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,js,jsx}": [
+      "eslint --fix",
+      "vitest related --run"
+    ]
   }
 }
